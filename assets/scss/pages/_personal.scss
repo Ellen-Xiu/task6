@@ -1,0 +1,21 @@
+.side-width {
+  width: 100%;
+}
+@media (min-width: 992px) {
+  .side-width {
+    width: 300px;
+  }
+}
+.tab-btn-bg {
+  .nav-link {
+    background-color: $white;
+  }
+}
+.planbtn {
+  width: 100%;
+}
+@media (min-width: 992px) {
+  .planbtn {
+    width: auto;
+  }
+}
